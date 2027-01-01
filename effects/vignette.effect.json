@@ -1,0 +1,15 @@
+{
+  "name": "vignette",
+  "description": "Static vignette.",
+  "params": {
+    "angle": {
+      "default": "PI/4",
+      "min": null,
+      "max": null,
+      "type": "str",
+      "description": ""
+    }
+  },
+  "filter": "vignette={angle}",
+  "source": "beatforge-builtin"
+}

@@ -1,0 +1,29 @@
+{
+  "name": "color_grade",
+  "description": "LUT matrix plus contrast/saturation.",
+  "params": {
+    "lut": {
+      "default": "teal_magenta",
+      "min": null,
+      "max": null,
+      "type": "str",
+      "description": ""
+    },
+    "contrast": {
+      "default": 1.15,
+      "min": 0.5,
+      "max": 2.0,
+      "type": "float",
+      "description": ""
+    },
+    "saturation": {
+      "default": 1.05,
+      "min": 0.0,
+      "max": 2.0,
+      "type": "float",
+      "description": ""
+    }
+  },
+  "filter": "eq=contrast={contrast}:saturation={saturation},colorchannelmixer={matrix}",
+  "source": "beatforge-builtin"
+}

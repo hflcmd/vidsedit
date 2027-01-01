@@ -1,0 +1,29 @@
+# Beatforge agent configuration.
+#
+# Every value here is optional — the agent discovers the rest from the repo
+# (see README §3.1). Values set here act as repo-wide defaults and are
+# overridden by pack README frontmatter and CLI flags.
+
+# Where exports are written, relative to the repo root (README §3.1 step 7).
+output_dir: exports
+
+# Default encoder / timeline settings (README §7.4, §11).
+fps: 30
+resolution: 1920x1080
+crf: 18
+preset: medium
+loudness_lufs: -14.0
+
+# Default cut grid (README §9).
+sync:
+  grid: beat            # beat | half-beat | bar | phrase
+  downbeat_cuts: true
+  allow_offbeat_stabs: true
+
+# Auditory perception pass (README §8).
+manual_listen:
+  enabled: true
+  max_duration_s: 600
+
+# Per-job render budget (README §6).
+render_timeout_s: 600

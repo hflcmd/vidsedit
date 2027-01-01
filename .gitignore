@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Beatforge runtime artifacts (rebuilt on every run; see README §3.1 / §5)
+exports/
+.beatforge/manifest.json
+.beatforge/cache/
+
+# OS / editor
+.DS_Store
+*.swp

@@ -1,0 +1,22 @@
+{
+  "name": "shake",
+  "description": "Deterministic per-frame translation (\u00b1N px).",
+  "params": {
+    "intensity": {
+      "default": 0.5,
+      "min": 0.0,
+      "max": 1.0,
+      "type": "float",
+      "description": ""
+    },
+    "frequency": {
+      "default": 18.0,
+      "min": 1.0,
+      "max": 60.0,
+      "type": "float",
+      "description": ""
+    }
+  },
+  "filter": "crop=iw-{amp}:ih-{amp}:'{half}+{half}*sin(t*{frequency})':'{half}+{half}*cos(t*{frequency})',scale={width}:{height}",
+  "source": "beatforge-builtin"
+}

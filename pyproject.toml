@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=66"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "beatforge"
+version = "2.2.0"
+description = "Beatforge — AI video & music editor agent (see README.md)"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = [
+    "PyYAML>=6.0",
+    "numpy>=1.24",
+    "scipy>=1.10",
+    "Pillow>=9.0",
+]
+
+[project.optional-dependencies]
+# Full analysis stack described in README §6.
+analysis = [
+    "librosa>=0.10",
+    "opencv-python-headless>=4.8",
+    "imageio-ffmpeg>=0.4.9",
+]
+dev = [
+    "pytest>=7.0",
+]
+
+[project.scripts]
+beatforge = "beatforge.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["beatforge*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

@@ -1,0 +1,13 @@
+# TikTok vertical recipe (README §11, §13).
+name: tiktok_vertical
+resolution: 1080x1920
+fps: 30
+max_duration_s: 60
+loudness_lufs: -14
+default_transition: cut
+cut_density: high          # cuts per bar: high | medium | low
+safe_area: true
+caption_safe_zone: bottom_15pct
+manual_listen: true
+crf: 18
+preset: medium

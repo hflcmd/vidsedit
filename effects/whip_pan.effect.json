@@ -1,0 +1,15 @@
+{
+  "name": "whip_pan",
+  "description": "Fast directional blur pan, used on transitions.",
+  "params": {
+    "intensity": {
+      "default": 0.5,
+      "min": 0.0,
+      "max": 1.0,
+      "type": "float",
+      "description": ""
+    }
+  },
+  "filter": "convolution=0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0",
+  "source": "beatforge-builtin"
+}

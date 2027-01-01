@@ -1,0 +1,15 @@
+{
+  "name": "particles",
+  "description": "Deterministic grain/sparkle burst (approximation).",
+  "params": {
+    "intensity": {
+      "default": 0.5,
+      "min": 0.0,
+      "max": 1.0,
+      "type": "float",
+      "description": ""
+    }
+  },
+  "filter": "noise=alls={strength}:allf=t+u,format=yuva420p",
+  "source": "beatforge-builtin"
+}

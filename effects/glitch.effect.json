@@ -1,0 +1,15 @@
+{
+  "name": "glitch",
+  "description": "Deterministic temporal noise burst (slice-style glitch).",
+  "params": {
+    "intensity": {
+      "default": 0.5,
+      "min": 0.0,
+      "max": 1.0,
+      "type": "float",
+      "description": ""
+    }
+  },
+  "filter": "noise=alls={strength}:allf=t+u",
+  "source": "beatforge-builtin"
+}

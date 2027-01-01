@@ -1,0 +1,57 @@
+{
+  "name": "text_overlay",
+  "description": "Caption. Requires effects_allowed and a font asset.",
+  "params": {
+    "text": {
+      "default": "",
+      "min": null,
+      "max": null,
+      "type": "str",
+      "description": ""
+    },
+    "font": {
+      "default": "",
+      "min": null,
+      "max": null,
+      "type": "str",
+      "description": ""
+    },
+    "size": {
+      "default": 48,
+      "min": 8,
+      "max": 200,
+      "type": "int",
+      "description": ""
+    },
+    "color": {
+      "default": "white",
+      "min": null,
+      "max": null,
+      "type": "str",
+      "description": ""
+    },
+    "x": {
+      "default": "(w-text_w)/2",
+      "min": null,
+      "max": null,
+      "type": "str",
+      "description": ""
+    },
+    "y": {
+      "default": "h-text_h-40",
+      "min": null,
+      "max": null,
+      "type": "str",
+      "description": ""
+    },
+    "box": {
+      "default": true,
+      "min": null,
+      "max": null,
+      "type": "bool",
+      "description": ""
+    }
+  },
+  "filter": "drawtext=fontfile={font}:text='{text}':fontsize={size}:fontcolor={color}:x={x}:y={y}:box={box}:boxcolor=black@0.5",
+  "source": "beatforge-builtin"
+}

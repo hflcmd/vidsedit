@@ -1,0 +1,29 @@
+{
+  "name": "pulse_zoom",
+  "description": "Beat-synced zoom punch that decays over N frames.",
+  "params": {
+    "intensity": {
+      "default": 0.5,
+      "min": 0.0,
+      "max": 1.0,
+      "type": "float",
+      "description": ""
+    },
+    "decay_frames": {
+      "default": 4,
+      "min": 1,
+      "max": 12,
+      "type": "int",
+      "description": ""
+    },
+    "on_beat": {
+      "default": true,
+      "min": null,
+      "max": null,
+      "type": "bool",
+      "description": ""
+    }
+  },
+  "filter": "zoompan=z='1+{zoom}*max(0,1-(on-1)/{decay_frames})':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=1:s={width}x{height}:fps={fps}",
+  "source": "beatforge-builtin"
+}
